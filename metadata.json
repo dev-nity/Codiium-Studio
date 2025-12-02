@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Codiium Builder",
+  "description": "A production-ready AI-powered website builder platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
